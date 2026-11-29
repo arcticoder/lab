@@ -205,6 +205,10 @@ new build, rather than by eye alone.
 
 Jump wires and Dupont jumpers are not tracked here: circuits assume enough
 are on the bench.
+Exception: a jumper converted into a dedicated part (cut, stripped, tinned for one
+assembly step) is tracked, with its own label and bag: e.g. the open-torsion-balance
+ground wire for the upper strip clamp (prepared from a Dupont jumper, added when the
+user reports the bag).
 
 ---
 
