@@ -62,7 +62,7 @@ Mat coordinates below are in cm on the cutting mat: x along the long printed rul
 - `STRIP SHEET`: the 0.05 mm stainless roll alone, loose, no creases, always on top of the bag (nothing pressing on it); the cut torsion strip (made 2026-11-22, in its own small bag labelled `TORSION STRIP`) goes in here with the roll, also on top.
 - `BRASS + COPPER`: brass rod, five copper pads, copper foil tape, PE foam tape.
 - `CALIBRATION`: the 0.1 g scale, the 1 g weight, and the 1-20 g set (arrived 2026-11-26; nickel-plated steel: keep away from the N42 discs, which stay in `MISC`).
-- `CABLES`: the JST-SH cables.
+- `CABLES`: the JST-SH cables (and the `GROUND WIRE` if the balance is ever taken apart).
 
 Not bagged: USB cables, the mains adapters, the soldering iron itself, the 30 cm steel ruler, the kitchen level and the spare X-acto blades.
 
@@ -200,6 +200,7 @@ new build, rather than by eye alone.
 | Calibration weight, 1 g | 1 | Received 2026-11-20 (1005005924323638). Not magnetic (N42 disc test by the user, 2026-11-20). Bag: `BALANCE MATERIALS`, sub-bag `CALIBRATION` |
 | Calibration weight set 1/2/5/10/20 g, nickel-plated steel | 1 set | Received 2026-11-26 (1005005974937195, 2026-11-14 order). Seller tolerance claim +/-0.003 g, not testable on the 0.1 g scale; weighed 2026-11-27: 1/2/5/10/20 g read 1.0/2.0/5.0/10.0/20.0 g; diameters not yet measured. Keep away from the N42 discs (`MISC`, a different bag). Bag: `BALANCE MATERIALS`, sub-bag `CALIBRATION` |
 | Safety glasses, SCVCN photochromic cycling glasses | 1 | Received 2026-11-26 (1005010228786764, 2026-11-14 order). For the brass hacksaw cut. Bag: `HAND TOOLS`, sub-bag `CUT + FILE` (next to the blades and files they are used with) |
+| Ground wire, open-torsion-balance upper strip clamp | 1 | Prepared 2026-11-29 from the longest Dupont male-male jumper (about 24 cm, white): one Dupont housing cut off, 5 mm stripped and tinned; the other end keeps its Dupont pin until assembly.md 8.3 decides the join. Installed in the balance (assembly.md 5.1), so not in a bag; if the balance is taken apart: label `GROUND WIRE`, bag `BALANCE MATERIALS`, sub-bag `CABLES` |
 
 ---
 
@@ -207,8 +208,7 @@ Jump wires and Dupont jumpers are not tracked here: circuits assume enough
 are on the bench.
 Exception: a jumper converted into a dedicated part (cut, stripped, tinned for one
 assembly step) is tracked, with its own label and bag: e.g. the open-torsion-balance
-ground wire for the upper strip clamp (prepared from a Dupont jumper, added when the
-user reports the bag).
+ground wire for the upper strip clamp (prepared from a Dupont jumper; logged above).
 
 ---
 
