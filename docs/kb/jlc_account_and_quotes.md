@@ -127,3 +127,6 @@ The orders tab already open in the app showed the 2026-11-18 order still `In Pro
 
 ## Main-board import charges (2026-11-27)
 The 2026-11-18 order (UPS Worldwide Express Saver) was billed CA$32.97 at delivery, paid by the user on UPS's pay page: government CA$20.37 (HST CA$8.49, other CA$11.88) plus UPS brokerage CA$12.60 (fee CA$12.00, GST/HST CA$0.60). The tracking page had quoted CA$39.27; the pay page's lower figure was what was charged. Landed cost: US$150.32 on the order page plus CA$32.97. JLC's own order total never includes these; a Canada-bound UPS order adds about 15 %.
+
+## 2026-11-30: main_board delivered
+The 2026-11-18 order (2 Economic PCBA boards and 3 bare PCBs, U7 not placed) arrived 2026-11-30; the user's photos showed all five boards, nothing visibly wrong (see open-torsion-balance `docs/kb/fab_ordering_notes.md`). The unused flash coupons ran to 2026-12-03; no further JLC order is planned (spend-shy).
