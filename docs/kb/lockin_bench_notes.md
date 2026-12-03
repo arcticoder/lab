@@ -150,3 +150,6 @@ signal-level diagnosis.
 
 The prototype check (A5) of github.com/arcticoder/open-torsion-balance uses this rig: `signal_conditioning/lockin_amplifier` first, then `signal_conditioning/optical_shadow_readout` (the TIA front end that reports how much light the
 LED puts on the photodiode, the number the experiment's noise model assumes at 100 uA). Keep both assembled on the breadboard until A5 has been run; the experiment's TODO says so. The lock-in's own bench facts above are unchanged.
+
+## State as of 2026-12-02 (user correction)
+The analog lock-in breadboard was never a finished circuit: the DC chain was healthy after the 2026-10-22 level walk, but `main.py` has not yet passed its checks and the eight-`[PASS]` goal is open. Do not describe it as "assembled". The long white wire (f30 to e60 in `breadboard-stage5.jpg`) was removed on or after 2026-11-29 and made into the open-torsion-balance's ground wire (lab/docs/inventory.md), so the build lacks that connection until a jumper replaces it (net not traced from the photo). The open-torsion-balance main board does NOT carry this circuit: it uses the ADS131A04 with the digital lock-in in firmware (`hardware/instrument/firmware/lockin.py`); no CD4066B or LM358 is in its `parts.py`. The lab's JPEG breadboard photos stay JPEG in Git LFS (35 files, about 73 MB; only open-torsion-balance pictures are `.jxl`).

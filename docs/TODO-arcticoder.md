@@ -45,7 +45,9 @@ The torsion-balance experiment's orders and builds are in [open-torsion-balance]
        `mpremote run main.py`; if `VA`/`VB` aren't near 1.1V at `floor`, `mpremote mount . run
        diagnose_demod.py`. To re-probe `INN`, push the jumper firmly into the `INN` strip and run
        `diagnose_levels.py` (it now says "floating" for a jumper not on a node). Eight `[PASS]` lines is
-       done; leave it assembled, item 2 builds on it.
+       done. The build is wired but never passed `main.py` (it is not a finished circuit). The long white
+       wire (f30 to e60 in `breadboard-stage5.jpg`) was taken off for the balance's ground wire: refit a
+       jumper there first. Item 2 builds on it.
 2. [ ] **`signal_conditioning/optical_shadow_readout` (`FORCEBAL`'s optical
        readout) — change the lock-in's front end.** Needs item 1 wired; no
        other parts to find. Swap the test-signal resistors for a TIA, a
