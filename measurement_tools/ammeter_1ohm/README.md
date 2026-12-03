@@ -20,7 +20,7 @@ once the short is removed.
 | File | Purpose |
 |------|---------|
 | `main.py` | MicroPython — reads GP26, averages ADC samples, prints current in mA |
-| `breadboard.jpg` | Photo of the actual bench jig |
+| `breadboard.jxl` | Photo of the actual bench jig |
 
 No `.spice`/`smoke_test.py` here — same reasoning as `ammeter_10ohm`: this
 is a live diagnostic readout tool, and the pass/fail call is made by the
@@ -81,7 +81,7 @@ its trip state under a dead short.
 
 ## Build
 
-1. Wire the circuit above — see `breadboard.jpg` for the as-built layout.
+1. Wire the circuit above — see `breadboard.jxl` for the as-built layout.
 2. `mpremote run main.py` and watch the serial output (`Current: N.N mA`).
 3. With the load unshorted, confirm a steady baseline reading.
 4. Short the polyfuse's downstream node to force a trip — current should

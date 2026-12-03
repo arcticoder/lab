@@ -90,7 +90,7 @@ problem with the model or the result.
 
 ## Validation
 
-First physical bench bring-up, 2026-09-12 (`breadboard2.jpg`), powered
+First physical bench bring-up, 2026-09-12 (`breadboard2.jxl`), powered
 from `psu_4xaa`, trimpot at an untouched intermediate setting.
 [`measurement_tools/oscillation_probe`](../../measurement_tools/oscillation_probe/)
 (built for this bring-up — see that folder's own README) read GP26
@@ -189,7 +189,7 @@ reuse unmodified for the rest of the NE555 batch** — see
 per-unit swap-and-check procedure.
 
 **Batch validation, remaining 9 units, same day (2026-09-13,
-`breadboard3.jpg`).** Each of IC 2 through IC 10 swapped into the same
+`breadboard3.jxl`).** Each of IC 2 through IC 10 swapped into the same
 socket/wiring (trimpot untouched throughout) and run through
 `oscillation_probe`:
 

@@ -830,7 +830,7 @@ that shows only the `:Zone.Identifier` file (rather than the real image
 alongside it) means the referenced photo doesn't exist in the repo yet,
 even if the user believes they already saved it — worth flagging rather
 than assuming the file is just named something slightly different. In
-this case the real `breadboard.jpg` followed shortly after in the same
+this case the real `breadboard.jxl` followed shortly after in the same
 session.
 
 ## `fuse_test_voltmeter`'s resistor-shorting instruction (hand-touching two bare leads) is unreliable — switched to a jumper seated in the breadboard rows instead (2026-08-28)
@@ -1182,7 +1182,7 @@ as `psu_ultralow_v1`'s already is.
 ## `psu_4xaa` gained an optional power switch, wired directly in the battery return leg — a genuine power-path break, unlike `fuse_test_voltmeter`'s signal-only arm switch (2026-09-06)
 
 The user added a slide switch to their physical `psu_4xaa` build (visible
-in `breadboard.jpg`) that wasn't in the original `breadboard.md`; they like having a power switch
+in `breadboard.jxl`) that wasn't in the original `breadboard.md`; they like having a power switch
 on their PSUs. Documented as an optional § 5 in
 `power_supplies/psu_4xaa/breadboard.md`: switch common (pin 2) in series
 between holder 4 (−) and the ground rail, pin 1 to the ground rail, pin 3
@@ -1562,7 +1562,7 @@ for genuinely slow/DC signals (its actual use in `psu_4xaa`), and
 `oscillation_probe` is the one to reach for whenever the question is
 specifically "is this node actually toggling."
 
-First real run, against `ne555_astable`'s bench build (`breadboard2.jpg`,
+First real run, against `ne555_astable`'s bench build (`breadboard2.jxl`,
 GP26 through the circuit's own 2:1 output divider per `breadboard.md`
 §4): `min=0.000V max=3.300V avg=1.796V swing=3.300V`, 113 zero-crossings,
 crude estimate ~1532 Hz. The zero-crossing count alone is unambiguous
@@ -1648,13 +1648,13 @@ bench session's narrative.
 ## Wide/far-away breadboard photos are not enough to catch real wiring bugs by eye — expect closer-up photos going forward (2026-09-13)
 
 `psu_4xaa`'s divider re-check (§ Validation in that circuit's README) was
-reviewed here from `validation_breadboard.jpg`-style wide shots, which
+reviewed here from `validation_breadboard.jxl`-style wide shots, which
 didn't resolve individual leads/jumper endpoints clearly enough to catch
 actual wiring issues that were present on the board. arcticoder found and
 fixed those issues themselves, purely by inspecting the physical board,
 and reported explicitly that the photos being too far away is the likely
 reason a review here didn't catch them first. Going forward, expect
-closer-up photos (see `psu_4xaa/validation_breadboard2.jpg` for the new
+closer-up photos (see `psu_4xaa/validation_breadboard2.jxl` for the new
 style) — but even those can still be too cluttered with tape/jumpers to
 fully verify topology by eye alone (confirmed on that same photo: dense
 tape wrapping and overlapping jumpers made it impossible to trace every
@@ -1692,4 +1692,4 @@ that would erase the marker.
 
 ## Pictures are `.jxl`, tracked by Git LFS (2026-10-30)
 
-In the sibling `open-torsion-balance` repo pictures are lossless JPEG XL (`tools/to_jxl.py` converts; GitHub does not render `.jxl` inline). `lab` keeps `*.jpg` and `*.jxl` in LFS (`.gitattributes`); its generated `schematic.png` files are gitignored and stay PNG. The user does not commit unless a TODO item says so.
+In the sibling `open-torsion-balance` repo pictures are lossless JPEG XL (`tools/to_jxl.py` converts; GitHub does not render `.jxl` inline). `lab` converted its tracked JPEGs to `.jxl` on 2026-12-02 (bit-exact JPEG reconstruction through pillow-jxl-plugin; the git-ignored tool-bag photos stay JPEG) and tracks `*.jxl` and `*.jpg` in LFS (`.gitattributes`); new photos go in as `.jxl`; its generated `schematic.png` files are gitignored and stay PNG. The user does not commit unless a TODO item says so.

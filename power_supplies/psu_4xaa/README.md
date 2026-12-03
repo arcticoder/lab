@@ -19,9 +19,9 @@ Spec: 6.0 V, <300 mA, ~1.6 W. See
 | `schematic.png` | Generated schematic image (gitignored — see repo `README.md`) |
 | `breadboard.md` | Step-by-step breadboard wiring |
 | `smoke_test.py` | Runs the netlist and asserts safe/expected values — see repo `README.md` § Smoke-testing |
-| `breadboard.jpg` | Photo of the base PSU build (2026-09-06, no validation divider) |
-| `validation_breadboard.jpg` | Photo of an earlier 2×10 kΩ divider attempt (2026-09-07), superseded by the 10 kΩ/5.1 kΩ pair now documented in § Validation — see [measurement_tools/raw_voltage_probe/breadboard4.jpg](../../measurement_tools/raw_voltage_probe/breadboard4.jpg) for the confirmed-working 10 kΩ/5.1 kΩ build (2026-09-11) |
-| `validation_breadboard2.jpg` | Close-up photo of a 2026-09-13 rebuild, after arcticoder found and fixed wiring issues by hand (a wide breadboard shot hadn't shown them clearly enough to catch from the photo alone) — confirmed working, GP26 ≈ 1.990 V |
+| `breadboard.jxl` | Photo of the base PSU build (2026-09-06, no validation divider) |
+| `validation_breadboard.jxl` | Photo of an earlier 2×10 kΩ divider attempt (2026-09-07), superseded by the 10 kΩ/5.1 kΩ pair now documented in § Validation — see [measurement_tools/raw_voltage_probe/breadboard4.jxl](../../measurement_tools/raw_voltage_probe/breadboard4.jxl) for the confirmed-working 10 kΩ/5.1 kΩ build (2026-09-11) |
+| `validation_breadboard2.jxl` | Close-up photo of a 2026-09-13 rebuild, after arcticoder found and fixed wiring issues by hand (a wide breadboard shot hadn't shown them clearly enough to catch from the photo alone) — confirmed working, GP26 ≈ 1.990 V |
 
 Every check in § Validation and § Troubleshooting below reads GP26 with
 [`measurement_tools/raw_voltage_probe`](../../measurement_tools/raw_voltage_probe/)'s
@@ -150,7 +150,7 @@ how that was resolved (it wasn't a single bad component).
 
 **Reconfirmed 2026-09-13 on a second rebuild: 1.990 V** — arcticoder
 found and fixed additional wiring issues by hand before this run
-(`validation_breadboard2.jpg`); a wide/far-away breadboard photo hadn't
+(`validation_breadboard2.jxl`); a wide/far-away breadboard photo hadn't
 made them visible enough to catch from a photo review alone. The Schottky
 now in this circuit is the one already exercised by this measurement —
 identifiable in the parts bin by curled legs and no tape (every other
@@ -198,7 +198,7 @@ have a bad row/strip contact.
 
 ### 1. Confirm the divider resistors are actually 10 kΩ and 5.1 kΩ
 
-Already visually confirmed from the color bands in `breadboard.jpg` —
+Already visually confirmed from the color bands in `breadboard.jxl` —
 no further action needed unless the physical parts in the build have
 since changed. If it's ever genuinely in doubt, pull one resistor out of
 circuit (out-of-circuit, so no parallel path through the rest of the

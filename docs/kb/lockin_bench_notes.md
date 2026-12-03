@@ -37,7 +37,7 @@ so the bin is in hand), `Rin` 2.2kΩ in place of 10kΩ (4.5×), a 220kΩ in plac
 of a 1MΩ source (4.5×). The kit's metal-film 1kΩ/10kΩ/100kΩ/1MΩ parts are all
 `brown black black x brown`; the user's photos can't settle a band at
 that angle. Clock pickup is ruled out as the main cause: the `floor` offset
-was −28mV. Photos of this build: `breadboard-stage1..5.jpg`; stage 5 shows
+was −28mV. Photos of this build: `breadboard-stage1..5.jxl`; stage 5 shows
 the final wiring.
 
 ## Probe technique worth reusing
@@ -152,4 +152,4 @@ The prototype check (A5) of github.com/arcticoder/open-torsion-balance uses this
 LED puts on the photodiode, the number the experiment's noise model assumes at 100 uA). Keep both assembled on the breadboard until A5 has been run; the experiment's TODO says so. The lock-in's own bench facts above are unchanged.
 
 ## State as of 2026-12-02 (user correction)
-The analog lock-in breadboard was never a finished circuit: the DC chain was healthy after the 2026-10-22 level walk, but `main.py` has not yet passed its checks and the eight-`[PASS]` goal is open. Do not describe it as "assembled". The long white wire (f30 to e60 in `breadboard-stage5.jpg`) was removed on or after 2026-11-29 and made into the open-torsion-balance's ground wire (lab/docs/inventory.md), so the build lacks that connection until a jumper replaces it (net not traced from the photo). The open-torsion-balance main board does NOT carry this circuit: it uses the ADS131A04 with the digital lock-in in firmware (`hardware/instrument/firmware/lockin.py`); no CD4066B or LM358 is in its `parts.py`. The lab's JPEG breadboard photos stay JPEG in Git LFS (35 files, about 73 MB; only open-torsion-balance pictures are `.jxl`).
+The analog lock-in breadboard was never a finished circuit: the DC chain was healthy after the 2026-10-22 level walk, but `main.py` has not yet passed its checks and the eight-`[PASS]` goal is open. Do not describe it as "assembled". The open-torsion-balance main board does NOT carry this circuit: it uses the ADS131A04 with the digital lock-in in firmware (`hardware/instrument/firmware/lockin.py`); no CD4066B or LM358 is in its `parts.py`. (A long white wire seen in `breadboard-stage5.jxl` was NOT taken for the balance's ground wire: the user mixed up two white wires; it may be a troubleshooting wire that is no longer on the board.) The lab's breadboard photos are now `.jxl` (converted 2026-12-02, bit-exact from the JPEGs, tracked by Git LFS through `*.jxl` in `.gitattributes`).

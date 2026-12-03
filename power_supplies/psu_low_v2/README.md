@@ -19,8 +19,8 @@ Spec: 3.0 V, <300 mA, ~0.9 W. See
 | `schematic.png` | Generated schematic image (gitignored — see repo `README.md`) |
 | `breadboard.md` | Step-by-step breadboard wiring |
 | `smoke_test.py` | Runs the netlist and asserts safe/expected values — see repo `README.md` § Smoke-testing |
-| `breadboard.jpg` | Photo of the as-assembled build (2026-09-16), before the Validation check below was run |
-| `breadboard2.jpg` | Photo taken alongside the passing 2026-09-17 validation run (Schottky flipped to correct orientation) — looks visually identical to `breadboard.jpg` since the worn cathode band gives no visible stripe either way |
+| `breadboard.jxl` | Photo of the as-assembled build (2026-09-16), before the Validation check below was run |
+| `breadboard2.jxl` | Photo taken alongside the passing 2026-09-17 validation run (Schottky flipped to correct orientation) — looks visually identical to `breadboard.jxl` since the worn cathode band gives no visible stripe either way |
 
 § Validation below reads GP26 with
 [`measurement_tools/raw_voltage_probe`](../../measurement_tools/raw_voltage_probe/)'s
@@ -113,7 +113,7 @@ voltage):
   current reaches the divider.
 
 **Confirmed on real hardware 2026-09-17: GP26 averaged 1.007 V** over 20
-readings (`raw_voltage_probe/main.py`; see `breadboard2.jpg` for the
+readings (`raw_voltage_probe/main.py`; see `breadboard2.jxl` for the
 as-tested build), matching the ~1.0 V correct-orientation figure above.
 **Root cause of the 2026-09-16 gap, found and
 fixed**: the Schottky's cathode-band paint had worn off, so its

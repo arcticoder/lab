@@ -133,7 +133,7 @@ watch the reading drift back. If the reading never moves:
 
 ## Bench findings (2026-09-15)
 
-First physical build (`breadboard.jpg`), TL082 and bias divider wired per
+First physical build (`breadboard.jxl`), TL082 and bias divider wired per
 spec. `main.py` output at rest:
 
 ```
@@ -167,7 +167,7 @@ would be invisible to this logging even if the electrode coupled
 something.
 
 **Secondary factor: electrode lead length.** The as-built electrode
-(`breadboard.jpg`) is a long (~30–40cm) Dupont jumper trailing off the
+(`breadboard.jxl`) is a long (~30–40cm) Dupont jumper trailing off the
 edge of the desk, not the short lead this file and `breadboard.md` both
 call for on this high-impedance node — a longer lead is more antenna,
 picking up ambient/mains noise rather than adding sensitivity. Worth

@@ -42,7 +42,7 @@ on a **separate breadboard** from `psu_4xaa` + `ne555_astable` +
 `oscillation_probe`, deliberately on **GP28 instead of GP26** so this
 jig's wiring never has to be added to or removed from the same breadboard
 `oscillation_probe` reads GP26 from — the two tools can now be used back
-to back without re-wiring either one. See `breadboard2.jpg` for the
+to back without re-wiring either one. See `breadboard2.jxl` for the
 as-built layout. Before trusting any reading, check `main.py`'s live
 `adc = machine.ADC(...)` and `R_REF` line against whatever is actually
 wired on the bench — this jig has been reused for at least three
@@ -69,9 +69,9 @@ can survive a visual check at build time.
 | File | Purpose |
 |------|---------|
 | `main.py` | MicroPython — reads GP28 (currently), averages ADC samples, computes and prints `R_x` against whatever `R_REF` is set to |
-| `breadboard.jpg` | Photo of the original 10Ω/GP26 shunt-characterization jig |
-| `breadboard2.jpg` | Photo of the 10kΩ/GP28 config, on its own breadboard (2026-09-13) |
-| `breadboard3.jpg` | Photo of the same 10kΩ/GP28 jig with a ribbon of Dupont probe leads running to the USB-C breakout board, set up to read its CC pins (2026-09-23) |
+| `breadboard.jxl` | Photo of the original 10Ω/GP26 shunt-characterization jig |
+| `breadboard2.jxl` | Photo of the 10kΩ/GP28 config, on its own breadboard (2026-09-13) |
+| `breadboard3.jxl` | Photo of the same 10kΩ/GP28 jig with a ribbon of Dupont probe leads running to the USB-C breakout board, set up to read its CC pins (2026-09-23) |
 
 No `.spice`/`smoke_test.py` here — this is a one-off measurement jig for
 characterizing a specific physical jumper chain, not a circuit with a
@@ -149,7 +149,7 @@ mode.
 
 ## Build
 
-1. Wire the circuit above — see `breadboard.jpg` for the as-built layout.
+1. Wire the circuit above — see `breadboard.jxl` for the as-built layout.
    The jumper chain under test goes in the `R_x` position (GPIO26 junction
    down to GND); swap in whatever unknown resistance needs measuring.
 2. `mpremote run main.py` and watch the serial output — it prints the

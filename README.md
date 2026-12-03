@@ -158,7 +158,7 @@ Each of these has been physically assembled and confirmed against its
 to a breadboard permanently — once a circuit's bench check passes and
 nothing else currently under construction needs its wiring in place, its
 parts go back to inventory; the netlist/breadboard.md/smoke_test.py stay
-as the record for rebuilding it later, along with a `breadboard.jpg`
+as the record for rebuilding it later, along with a `breadboard.jxl`
 photo of the as-built jig where one was taken (see each circuit's own
 `README.md` § Files).
 
@@ -287,7 +287,7 @@ measurement_tools/
         fuse_test_voltmeter.spice
         schematic.png         (generated, gitignored)
         breadboard.md
-        breadboard.jpg
+        breadboard.jxl
         main.py
         smoke_test.py
         README.md
@@ -296,24 +296,24 @@ measurement_tools/
         cd4066_switch_tester.spice
         schematic.png         (generated, gitignored)
         breadboard.md
-        breadboard.jpg
+        breadboard.jxl
         main.py
         smoke_test.py
         README.md
 
     ammeter_10ohm/           10Ω-shunt current-based polyfuse tester (built & bench-tested)
         main.py
-        breadboard.jpg
+        breadboard.jxl
         README.md
 
     ammeter_1ohm/            ~1Ω-shunt version for 500mA polyfuses (built & bench-tested)
         main.py
-        breadboard.jpg
+        breadboard.jxl
         README.md
 
     resistance_measurement/  voltage-divider jig for measuring an unknown low resistance (built & bench-tested)
         main.py
-        breadboard.jpg
+        breadboard.jxl
         README.md
 
     raw_voltage_probe/       plain averaged-voltage reader at GP26, no divider math (built & bench-tested; reused by psu_4xaa)
@@ -328,7 +328,7 @@ measurement_tools/
         capacitance_bridge.spice
         schematic.png         (generated, gitignored)
         breadboard.md
-        breadboard.jpg
+        breadboard.jxl
         main.py
         smoke_test.py
         README.md
@@ -381,8 +381,8 @@ power_supplies/
         psu_4xaa.spice
         schematic.png         (generated, gitignored)
         breadboard.md
-        breadboard.jpg
-        validation_breadboard.jpg
+        breadboard.jxl
+        validation_breadboard.jxl
         smoke_test.py
         README.md
 
@@ -409,7 +409,7 @@ signal_conditioning/
         voltage_reference_lm358.spice
         schematic.png         (generated, gitignored)
         breadboard.md
-        breadboard.jpg
+        breadboard.jxl
         main.py
         smoke_test.py
         README.md
@@ -418,7 +418,7 @@ signal_conditioning/
         transimpedance_amplifier.spice
         schematic.png         (generated, gitignored)
         breadboard.md
-        breadboard.jpg
+        breadboard.jxl
         main.py
         smoke_test.py
         README.md
@@ -451,7 +451,7 @@ signal_conditioning/
         phase_detector.spice
         schematic.png         (generated, gitignored)
         breadboard.md
-        breadboard.jpg
+        breadboard.jxl
         main.py
         smoke_test.py
         README.md
@@ -461,7 +461,7 @@ safety/
         thermal_monitor.spice
         schematic.png         (generated, gitignored)
         breadboard.md
-        breadboard.jpg
+        breadboard.jxl
         main.py
         smoke_test.py
         README.md
@@ -479,8 +479,8 @@ oscillators/
         ne555_astable.spice
         schematic.png         (generated, gitignored)
         breadboard.md
-        breadboard.jpg
-        breadboard2.jpg
+        breadboard.jxl
+        breadboard2.jxl
         smoke_test.py
         README.md
 

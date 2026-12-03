@@ -44,7 +44,7 @@ channel, one job.
 | `schematic.png` | Generated schematic image (gitignored — see repo `README.md`) |
 | `quickstart.md` | Just one fuse, one battery, in front of you right now — the direct build, no tiers/batch framing |
 | `breadboard.md` | Full self-check → test → demo procedure (500 mA tier, batches of fuses, PSU demo) |
-| `breadboard.jpg` | Photo of the actual bench jig |
+| `breadboard.jxl` | Photo of the actual bench jig |
 | `main.py` | MicroPython — reads GP26, prints voltage over USB serial, flags trip/reset |
 | `smoke_test.py` | Runs the netlist and asserts safe/expected values — see repo `README.md` § Smoke-testing |
 

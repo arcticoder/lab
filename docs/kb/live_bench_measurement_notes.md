@@ -81,7 +81,7 @@ counts.
 
 ## Photos of wiring: what the 2026-10-01 bench photo could and couldn't show
 
-The `logic_analyzer_check/breadboard.jpg` photo showed the Pico end of two
+The `logic_analyzer_check/breadboard.jxl` photo showed the Pico end of two
 jumpers on the breadboard rows beside Pico pins 20 and 18 (consistent with
 the guide) and, on the analyzer end, one wire seated on a header and one
 jumper end hanging free near the board corner. At 2× crop the header was

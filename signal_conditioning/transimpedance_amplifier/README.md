@@ -95,7 +95,7 @@ photodiode is wired backwards (anode/cathode swapped), or the LM358 isn't
 getting power on pin 8/pin 4.
 
 **Bench result, 2026-09-16:** physically assembled
-(`breadboard.jpg`), powered from `psu_low_v2` (assembled the same day,
+(`breadboard.jxl`), powered from `psu_low_v2` (assembled the same day,
 see that circuit's own README). `main.py` output:
 
 ```

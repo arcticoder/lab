@@ -189,7 +189,7 @@ matching, so don't assume one file makes the other redundant.
   now leads with adding the PD trigger board and power-resistor
   assortment (both real `ACTIVELIM` needs) and checking out.
 - **`measurement_tools/resistance_measurement` set up for the USB-C
-  breakout CC-pin check (`breadboard3.jpg`); first pass read open,
+  breakout CC-pin check (`breadboard3.jxl`); first pass read open,
   which was not yet a CC measurement.** The drifting 700kΩ–850kΩ
   prints were the open-input signature of this jig (ADC top-of-range
   noise, ~3.26V), not a resistance. `main.py` now reports "Circuit Open"
@@ -360,7 +360,7 @@ matching, so don't assume one file makes the other redundant.
 - **NE555 batch — remaining 9 of 10 units validated PASS.** With the
   output-divider fault fixed (same day, above), swapped IC 2 through IC
   10 through the same `ne555_astable` socket/wiring and ran
-  `oscillation_probe` on each (`breadboard3.jpg`): all 9 show swing
+  `oscillation_probe` on each (`breadboard3.jxl`): all 9 show swing
   ~2.2-2.25V and crossings in the low hundreds, matching IC 1's already-
   passed reading. **All 10 units in the batch are now validated** — see
   `oscillators/ne555_astable/README.md` § Validation for the per-unit
@@ -536,7 +536,7 @@ matching, so don't assume one file makes the other redundant.
   is expected for a short capture window against two close, slowly-
   drifting frequencies (see `docs/kb/bench_photo_diagnostics_notes.md`
   for the same-reading-window nuance) — not a sign of a problem, since it
-  did move. A `breadboard.jpg` photo of the as-built jig was saved.
+  did move. A `breadboard.jxl` photo of the as-built jig was saved.
   Circuit broken back down afterward (Pico unplugged), per the same
   ephemeral-circuit convention. Moved `phase_detector` from `README.md`'s
   "designed, not yet built" table to "built & bench-tested"; removed its

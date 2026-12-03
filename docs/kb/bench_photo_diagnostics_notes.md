@@ -91,7 +91,7 @@ unit is now flagged so a future session doesn't re-trust its band either.
 
 ## Photo-based breadboard verification: crop before trusting a `breadboard.md` diff against reality
 
-When a user reports a bench result and attaches a `breadboard.jpg`,
+When a user reports a bench result and attaches a `breadboard.jxl`,
 it's worth actually zooming into it rather than taking the written
 `breadboard.md` steps on faith — the two can diverge. Technique used
 here: `PIL.Image.open(...).crop(box).save(...)`, then `Read` the
@@ -103,8 +103,8 @@ components; crop tightly around the area of interest (2–4x zoom) to
 read resistor color bands, diode band orientation, IC pin-1 dots, and
 switch positions.
 
-Doing this on `transimpedance_amplifier/breadboard.jpg` and
-`psu_low_v2/breadboard.jpg` (2026-09-16) found a slide switch and a
+Doing this on `transimpedance_amplifier/breadboard.jxl` and
+`psu_low_v2/breadboard.jxl` (2026-09-16) found a slide switch and a
 small diode-looking component on the shared breadboard that **neither
 circuit's `breadboard.md` documents** — they're presumably part of
 `psu_low_v2`'s own build (a switch isn't in that file's wiring steps
@@ -161,7 +161,7 @@ by the one glitch observed.
 
 ## Photo-based verification can't always distinguish a thermistor bead from a resistor, or confirm a lead is seated
 
-Cropped `safety/thermal_monitor/breadboard.jpg` (2026-09-21, same
+Cropped `safety/thermal_monitor/breadboard.jxl` (2026-09-21, same
 technique as the entry below) looking for the MF52AT thermistor
 specifically. Found: the LED, its 220Ω current-limit resistor, and what
 is presumably the second in-circuit resistor (`Rref`, 10kΩ) — both of
@@ -217,7 +217,7 @@ from the adjacent drive-pin lead, ADC leakage), which crosses either
 threshold in far less than 1ms.
 
 **The breadboard photo confirmed it, but only after cropping/zooming —
-not from the full-frame image.** `Read`ing `breadboard.jpg` at full
+not from the full-frame image.** `Read`ing `breadboard.jxl` at full
 frame shows a resistor and a capacitor near the Pico's pins with wires
 converging on a plausible junction; at that resolution the wiring looks
 right. Cropping progressively tighter with PIL (`Image.crop` + a 5–8×
@@ -319,7 +319,7 @@ Two takeaways for future sessions:
    now does (`OPEN_FRACTION` = 0.97, ~320kΩ at 10kΩ).
 2. "Open" from a probe setup only means something after a positive
    control (probe tips touched together → "Short to GND or 0 Ohms").
-   `breadboard3.jpg` shows a ribbon of Dupont leads whose breadboard-end
+   `breadboard3.jxl` shows a ribbon of Dupont leads whose breadboard-end
    pins look like they lie on the board rather than sit in holes; from a
    photo alone that can't be settled, so the check was handed back as a
    step with a positive control rather than declared a CC-pin result.
@@ -411,7 +411,7 @@ reports it, put it in `parts_reference.md`.
 
 ## SCOPELA header silkscreen is `PB`/`PD`, not `D0`–`D15` (2026-10-01)
 
-The `CY7C68013A.jpg` photo shows J2 and J1 with pads labeled `PB0`–`PB7`,
+The `CY7C68013A.jxl` photo shows J2 and J1 with pads labeled `PB0`–`PB7`,
 `PD0`–`PD7`, `PA0`–`PA7`, `CTL0`–`CTL2`, `RDY0/1`, `CLK`, `IFCLK`, `SCL`,
 `SDA`, plus several `GND` and `VCC` pads (full map in `parts_reference.md`).
 `sigrok`'s `D0`–`D15` aren't printed anywhere. The wiring guide had told

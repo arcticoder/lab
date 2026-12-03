@@ -21,7 +21,7 @@ and recover once the short is removed.
 | File | Purpose |
 |------|---------|
 | `main.py` | MicroPython — reads GP26, prints current in mA over USB serial |
-| `breadboard.jpg` | Photo of the actual bench jig |
+| `breadboard.jxl` | Photo of the actual bench jig |
 
 No `.spice`/`smoke_test.py` here — this is a live diagnostic readout tool
 (like a bench ammeter), not a circuit with a fixed pass/fail netlist
@@ -59,7 +59,7 @@ Pico read current again.
 
 ## Build
 
-1. Wire the circuit above on a breadboard — see `breadboard.jpg` for the
+1. Wire the circuit above on a breadboard — see `breadboard.jxl` for the
    as-built layout.
 2. `mpremote run main.py` and watch the serial output (`mA` printed
    continuously, ~10 samples/sec).
