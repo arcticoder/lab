@@ -112,9 +112,7 @@ The torsion-balance experiment's orders and builds are in [open-torsion-balance]
   the ADS1115 on 2026-10-22), and the fab board carries its own ADC and accelerometer, so neither
   module is built. The designs stay in the repo as references. The ADS1115's refund window, if it
   matters, is on the order page.
-- RP2040-Zero (headers loose, not soldered) and the optional RP2350-Zero — the fab board carries its
-  own RP2040. The Zero stays in inventory for a press-fit test only; the RP2350 needs a chip check in the
-  raw-register scripts first ([kb/rp2350_notes.md](kb/rp2350_notes.md)).
+- RP2040-Zero and the optional RP2350-Zero — the fab board carries its own RP2040, so neither is a build target. Since 2026-12-02 the RP2040-Zero is the measuring tool for the open-torsion-balance bring-up (the Pico stays on the lock-in); its one open action, soldering its headers, is item 5 in that repo's `docs/TODO-arcticoder.md` and not repeated here. The RP2350 needs a chip check in the raw-register scripts first ([kb/rp2350_notes.md](kb/rp2350_notes.md)).
 - `protection/active_current_limiter` (`ACTIVELIM`) — designed and
   simulated, one IRLZ44N on hand, but nothing on this bench needs its
   protection yet: it exists to guard `psu_medhigh`/`psu_high`, and that

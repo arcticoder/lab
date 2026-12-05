@@ -305,7 +305,7 @@ Printing with these: the balance's frame plan is in `open-torsion-balance/docs/p
 | WorkPro 30W Soldering Iron    | 1        | Received 2026-08-24                                        |
 | Rosin core solder (tube)      | 1        | Included with iron                                          |
 | Soldering iron stand          | 1        | Included with iron                                          |
-| Soldering tip, 5/32 in.       | 2        | Included with iron                                          |
+| Soldering tip, 5/32 in.       | 2        | Included with iron. 2026-12-04: the oxidised one was swapped out and is retired in a ziploc bag (the user did not say which sub-bag); the other is in the iron. The yellow holder's extra tip became the iron's tip. 5 new 30 W pointed tips are on order (`orders.md`, 2026-12-03 order) |
 | 18-in-1 wire stripper/crimper pliers | 1 | Received 2026-09-03; high-carbon steel + PVC handle. Resolves the wire-stripper dependency that was blocking `psu_ultralow_v1`/`psu_low_v2` AA-holder lead termination in `lab/`. |
 | Digital calipers (LCD) | 1 | Received 2026-11-09 (AliExpress, with the thin nuts). Ships without the cell: needs one SR44/LR44 (1.55 V, 11.6 x 5.4 mm); the 2026-11-10 order's cells are still in transit (2026-11-20). Bag: `HAND TOOLS`, sub-bag `MEASURE` |
 | X-acto knife with one blade fitted | 1 | Owned (user, 2026-11-20); the spare blades are stored elsewhere. Strip cutting. Bag: `CUT + FILE` |

@@ -773,6 +773,16 @@ recorded here.
 
 ## On order (placed, not yet received)
 
+### 2026-12-03 order (AliExpress, soldering bench and a button cell; placed by the user 2026-12-03, 3 line items; prices and delivery estimate not given to the agent)
+
+| Item | Listing | Variant | Price |
+|------|---------|---------|-------|
+| Pointed soldering iron tips, 5 pcs, 30 W/40 W/60 W set | https://www.aliexpress.com/item/1005001334201531.html | `30W` (listing: 3.7 mm diameter, 65 mm long, copper plated with iron, nickel and chromium, pre-tinned lead-free) | not given |
+| Soldering-tip cleaner: steel-wool mesh in a stainless/aluminium dome stand (70 x 66 mm, listing model ZXC016) | https://www.aliexpress.com/item/1005009272198246.html | `H` | not given |
+| CR927 lithium button cells (3 V, 38 mAh, 9.5 x 2.7 mm), 2 pcs | https://www.aliexpress.com/item/1005005765011164.html | `2PCS CR927` | not given |
+
+Why: a spare stock of tips (the iron's tip was oxidised and the user swapped in the spare on 2026-12-04, so there is no spare left until these arrive; the WorkPro 30 W iron's own tips are 5/32 in = about 4 mm, so check the fit on arrival); the steel-wool cleaner replaces the wet sponge (the user expects the plated tips to wear faster on it; the listing says to push the tip into the wool, never brush it); the cell is for a use outside this repo, and one of the two stays in inventory. The listings' manuals (read 2026-12-04, files deleted) hold nothing beyond the listing text: the cleaner's is a generic page (use the wool without water, store dry), the cell's is a generic coin-cell sheet for CR2032-type cells (no CR927 data; do not store with metal objects, do not recharge).
+
 ### 2026-11-10 order (AliExpress, balance workshop; placed by the user 2026-11-10, 7 line items; 6 received 2026-11-20, the LR44 cells still in transit; AliExpress now promises delivery by 2027-01-13, although the parcel left Humen on 2026-11-18 for the Hong Kong airline and is tracked by two carriers: probably a padded promise date, not a real delay)
 
 Prices in CAD as in the cart; the order cleared the Choice free-shipping threshold (it was C$0.66 short before the files were added). Cart total C$14.19.
