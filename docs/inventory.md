@@ -318,6 +318,8 @@ Printing with these: the balance's frame plan is in `open-torsion-balance/docs/p
 | Mechanical pencil | 1 | Owned. Bag: `MEASURE` |
 | Soldering-iron holder (yellow) with an extra tip | 1 | Owned. Bag: `SOLDERING` |
 | Double-sided clear acrylic adhesive squares, 60 x 60 x 1 mm | 10 | AliExpress 1005008517680972 (variant 60x60 mm, 10 pcs); order date not recorded; count not verified. Bag: `GLUE + GREASE` |
+| IKEA FIXA cordless screwdriver, 7.2 V | 1 | Owned (user, 2026-12-06); used to drill the saw guide's holes. Bag: not assigned |
+| Pin vise, printed (Printables 133502) | 1 | Owned (user); its PLA chuck cannot hold twist drills (2026-12-06), so it is not a drilling tool. Bag: not assigned |
 | Dremel 3000 rotary tool | 1 | Owned (photographed 2026-11-11). Corded, 1/8 in collet, wrench, belt hook. No stand, guard or flex shaft. Bag: not assigned |
 | Dremel rotary-tool accessories | 1 set | Photographed 2026-11-11: Dremel reinforced cut-off wheel (31 mm diameter, 1.0 mm thick by the user's measurement), a screw mandrel, five sanding drums, four felt polishing wheels and polishing compound, two aluminium-oxide grinding stones, eight carbide/HSS carving burrs, about five twist drills, a dressing stone. Bag: not assigned |
 | Solder wick (desoldering braid), 1.0mm × 1.5m | 1 | Ordered 2026-10-05, arrived by 2026-10-17. Clears the GY-521's bridged header pins (procedure in `signal_conditioning/accelerometer_interface/breadboard.md`) and any bridge on the ADS1115's or RP2040-Zero's headers. Bag: `BENCH + FASTENERS`, sub-bag `SOLDERING` |
