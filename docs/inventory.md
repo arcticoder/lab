@@ -42,7 +42,7 @@ Mat coordinates below are in cm on the cutting mat: x along the long printed rul
 **Bag `HAND TOOLS`** (sub-bags):
 - `CUT + FILE`: X-acto with its one blade (`tools_01`, y 19.5-21.5; the user's other blades are stored elsewhere), utility-knife blades and their one two-part case (`tools_05`, x 21-27), the two red-handled diamond needle files (`tools_04`, x 21-23), deburring tool (`tools_02`, y 26-29), the safety glasses (arrived 2026-11-26; worn for the brass cut). The 30 cm steel ruler stays out of the bags.
 - `GRIP + STRIP`: blue side cutters (`tools_01`, y 0-5), needle-nose pliers (`tools_02`, y 14-19), red 18-in-1 stripper (`tools_01`, y 22-28), ESD tweezers (`tools_03`, x 1-3.5), the printed JST tweezers (white U-clip: `tools_03`, x 15-22, y 11-14.5; `tools_06`, x 3-6, y 14.5-21; Printables 461004).
-- `MEASURE`: digital calipers (`tools_01`, y 14-19) with the LR44 cells once they arrive, the mechanical pencil (`tools_06`, x 0.5-1.5, y 6-22; `tools_03`, y 26).
+- `MEASURE`: digital calipers (`tools_01`, y 14-19) with the spare LR44 cells, the mechanical pencil (`tools_06`, x 0.5-1.5, y 6-22; `tools_03`, y 26).
 - `PRINTER`: `NOZZLES` (existing sub-bag, stays closed), black scraper (`tools_01`, y 6.5-12), the two blue-capped tubes of needles (`tools_04`, x 2-12, y 0.5-2.5), brass wire brush (`tools_04`, x 25-28) with its printed cap cover (grey, `tools_04`, x 27-30, y 20-22; MakerWorld 2028170), white plastic pry stick (`tools_04`, bottom, x 13-26), white spudger (`tools_03`, x 4-5.5).
 
 **Bag `BENCH + FASTENERS`** (sub-bags):
@@ -196,7 +196,7 @@ new build, rather than by eye alone.
 | Stainless flat washer, DIN125, M3 x 7 x 0.5 mm | 100 | Received 2026-11-20 (2026-11-10 AliExpress order, 4000174460068). The balance needs about 20. Bag: `BENCH + FASTENERS`, sub-bag `SCREWS + NUTS` |
 | Mini hacksaw blade, 6 in, 24T, 150 x 6 x 0.4 mm | 10 | Received 2026-11-20 (1005001586493266). For the brass ballast cut in the printed handle. Bag: `HAND TOOLS`, sub-bag `CUT + FILE` |
 | Diamond needle file set, 14 cm, 2 pcs | 1 | Received 2026-11-20 (1005007161620280). Flat (user, 2026-11-20). Bag: `HAND TOOLS`, sub-bag `CUT + FILE` |
-| LR44 button cell, 1.55 V (not yet received) | 0 (5 ordered) | In transit (2026-11-10 order, 1005005805225475; not arrived as of 2026-11-20). One goes in the calipers. |
+| LR44 button cell, 1.55 V | 5 (1 in the calipers) | Received 2026-12-07 (2026-11-10 order, 1005005805225475); the calipers work with one. Bag: `HAND TOOLS`, sub-bag `MEASURE` (spares with the calipers) |
 | JST-SH 1.0 mm 2-pin cable, 10 cm, flying leads | 5 | Received 2026-11-20 (1005004138501132). Strip-sensor and plate-driver leads. Bag: `BALANCE MATERIALS`, sub-bag `CABLES` |
 | Digital pocket scale, 0.1 g / 0.5 kg | 1 | Received 2026-11-20 (32454982206). Powers on and off (user). Takes AAA cells (none included). Zero and 1 g check passed 2026-11-27 (1.0 g with both 1 g pieces; 2/5/10/20 g read 2.0/5.0/10.0/20.0 g). Bag: `BALANCE MATERIALS`, sub-bag `CALIBRATION` |
 | Calibration weight, 1 g | 1 | Received 2026-11-20 (1005005924323638). Not magnetic (N42 disc test by the user, 2026-11-20). Bag: `BALANCE MATERIALS`, sub-bag `CALIBRATION` |
@@ -307,7 +307,7 @@ Printing with these: the balance's frame plan is in `open-torsion-balance/docs/p
 | Soldering iron stand          | 1        | Included with iron                                          |
 | Soldering tip, 5/32 in.       | 2        | Included with iron. 2026-12-04: the oxidised one was swapped out and is retired in a ziploc bag (the user did not say which sub-bag); the other is in the iron. The yellow holder's extra tip became the iron's tip. 5 new 30 W pointed tips are on order (`orders.md`, 2026-12-03 order) |
 | 18-in-1 wire stripper/crimper pliers | 1 | Received 2026-09-03; high-carbon steel + PVC handle. Resolves the wire-stripper dependency that was blocking `psu_ultralow_v1`/`psu_low_v2` AA-holder lead termination in `lab/`. |
-| Digital calipers (LCD) | 1 | Received 2026-11-09 (AliExpress, with the thin nuts). Ships without the cell: needs one SR44/LR44 (1.55 V, 11.6 x 5.4 mm); the 2026-11-10 order's cells are still in transit (2026-11-20). Bag: `HAND TOOLS`, sub-bag `MEASURE` |
+| Digital calipers (LCD) | 1 | Received 2026-11-09 (AliExpress, with the thin nuts); working since the LR44 cells arrived 2026-12-07. Bag: `HAND TOOLS`, sub-bag `MEASURE` |
 | X-acto knife with one blade fitted | 1 | Owned (user, 2026-11-20); the spare blades are stored elsewhere. Strip cutting. Bag: `CUT + FILE` |
 | Steel ruler, stainless, 30 cm | 1 | Owned (user, 2026-11-20). Strip cutting. Stays out of the freezer bags for now |
 | Yellow multi-tool pen with a built-in small bubble level | 1 | Owned (user, 2026-11-20). This is the bubble level for the balance trim (another small level is on a tape measure in the kitchen). Bag: `DRIVERS` |

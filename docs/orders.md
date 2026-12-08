@@ -153,7 +153,7 @@ The 2026-11-10 AliExpress order (cells, JST-SH cable, hacksaw blades, washers, 1
 
 - Listing: https://www.aliexpress.com/item/1005010507401042.html (brand HOWSHENG, model 304-439); variant M3, 20 pieces.
 - DIN439 is the **thin** (low) nut: thinner than the standard M3 nut, so it sits loosely in a pocket sized for a standard one. Used for the 10 stainless nuts the balance needs; the other 10 are spares. Check on arrival that a disc magnet does not pull them.
-- The digital calipers in the same checkout: listing and price not recorded; logged in `inventory.md` under Tools. They arrived without a battery: they take one SR44/LR44 (1.55 V button cell), so they stay unusable until the cells of the 2026-11-10 order arrive (still in transit as of 2026-11-20).
+- The digital calipers in the same checkout: listing and price not recorded; logged in `inventory.md` under Tools. They arrived without a battery: they take one SR44/LR44 (1.55 V button cell), so they stayed unusable until 2026-12-07, when the cells of the 2026-11-10 order arrive (still in transit as of 2026-11-20).
 
 ### AliExpress order placed 2026-10-24, received 2026-11-05 (torsion-balance materials; the experiment is in the [open-torsion-balance](https://github.com/arcticoder/open-torsion-balance) repo)
 
@@ -783,7 +783,7 @@ recorded here.
 
 Why: a spare stock of tips (the iron's tip was oxidised and the user swapped in the spare on 2026-12-04, so there is no spare left until these arrive; the WorkPro 30 W iron's own tips are 5/32 in = about 4 mm, so check the fit on arrival); the steel-wool cleaner replaces the wet sponge (the user expects the plated tips to wear faster on it; the listing says to push the tip into the wool, never brush it); the cell is for a use outside this repo, and one of the two stays in inventory. The listings' manuals (read 2026-12-04, files deleted) hold nothing beyond the listing text: the cleaner's is a generic page (use the wool without water, store dry), the cell's is a generic coin-cell sheet for CR2032-type cells (no CR927 data; do not store with metal objects, do not recharge).
 
-### 2026-11-10 order (AliExpress, balance workshop; placed by the user 2026-11-10, 7 line items; 6 received 2026-11-20, the LR44 cells still in transit; AliExpress now promises delivery by 2027-01-13, although the parcel left Humen on 2026-11-18 for the Hong Kong airline and is tracked by two carriers: probably a padded promise date, not a real delay)
+### 2026-11-10 order (AliExpress, balance workshop; placed by the user 2026-11-10, 7 line items; 6 received 2026-11-20, the LR44 cells received 2026-12-07; AliExpress now promises delivery by 2027-01-13, although the parcel left Humen on 2026-11-18 for the Hong Kong airline and is tracked by two carriers: probably a padded promise date, not a real delay)
 
 Prices in CAD as in the cart; the order cleared the Choice free-shipping threshold (it was C$0.66 short before the files were added). Cart total C$14.19.
 
