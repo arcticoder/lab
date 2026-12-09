@@ -38,33 +38,16 @@ The torsion-balance experiment's orders and builds are in [open-torsion-balance]
 
 ## Ready to build now — parts on hand
 
-1. [ ] **`signal_conditioning/lockin_amplifier` (`LOCKIN`/`DEMOD`) — run it.** The 2026-10-22 level walk
-       read every point correctly (`+` rail 3.300V, `VMR` 1.142V, `VMO` 1.143V, `OUT1` 1.134V, supply pins
-       3.3V, ground pins 0.017V); the `INN` reading (0.758V) was the jumper not touching the row, since
-       the same value shows with it off the board. So the DC chain is healthy. Pull the `GP28` jumper and
-       `mpremote run main.py`; if `VA`/`VB` aren't near 1.1V at `floor`, `mpremote mount . run
-       diagnose_demod.py`. To re-probe `INN`, push the jumper firmly into the `INN` strip and run
-       `diagnose_levels.py` (it now says "floating" for a jumper not on a node). Eight `[PASS]` lines is
-       done. The build is wired but has never passed `main.py` (it is not a finished circuit). Item 2 builds on it.
-2. [ ] **`signal_conditioning/optical_shadow_readout` (`FORCEBAL`'s optical
-       readout) — change the lock-in's front end.** Needs item 1 wired; no
-       other parts to find. Swap the test-signal resistors for a TIA, a
-       photodiode and a red LED, add a third LM358, a push button and a card
-       flag ([breadboard.md](../signal_conditioning/optical_shadow_readout/breadboard.md)),
-       then `mpremote run main.py`; it asks for a phone flashlight and the
-       flag. All `[PASS]` lines is done; it also reports how much light the
-       LED really puts on the photodiode, the one number the force-noise prediction assumes.
-3. [ ] **`measurement_tools/signal_generator_r2r` (`TESTSIG`) — wire the ladder and run the
+1. [ ] **`measurement_tools/signal_generator_r2r` (`TESTSIG`) — wire the ladder and run the
        bring-up.** Nine 2kΩ, eight 1kΩ, one 10kΩ, an LM358P and 100nF
-       ([breadboard.md](../measurement_tools/signal_generator_r2r/breadboard.md)); on the Pico once
-       items 1–2 are done. `mpremote mount . run main.py`: eight `[PASS]` lines is done, and the run
+       ([breadboard.md](../measurement_tools/signal_generator_r2r/breadboard.md)) on the Pico. `mpremote mount . run main.py`: eight `[PASS]` lines is done, and the run
        prints the real frequency ceiling. Its PIO + DMA code carries over to the fab board.
-4. [ ] **`signal_conditioning/charge_amplifier` (`CHGAMP`) — retry with a
+2. [ ] **`signal_conditioning/charge_amplifier` (`CHGAMP`) — retry with a
        leaded piezo disc.** Retry of the 2026-09-16 attempt; the leaded discs
        need no soldering to the disc. TL082, 1MΩ ×3, 10nF
        ([breadboard.md](../signal_conditioning/charge_amplifier/breadboard.md));
        `mpremote run main.py`. All `[PASS]` lines is done.
-5. [ ] **`signal_conditioning/hall_amplifier` (`HALLAMP`) — first run of a
+3. [ ] **`signal_conditioning/hall_amplifier` (`HALLAMP`) — first run of a
        49E/SS49E, then the magnet test.** Read each sensor's top mark first
        (the SS49E listing also sold latching types), then wire it per
        [breadboard.md](../signal_conditioning/hall_amplifier/breadboard.md),
@@ -72,18 +55,18 @@ The torsion-balance experiment's orders and builds are in [open-torsion-balance]
        0.94V. `[PASS]` for the noise line, then the magnet test: hold a disc
        with its curved side toward the sensor, not a flat face. Try a second
        sensor if the first can't be nulled.
-6. [ ] **`oscillators/vibration_driver` (`SIMPGEN`'s actuator stage) — wire it
+4. [ ] **`oscillators/vibration_driver` (`SIMPGEN`'s actuator stage) — wire it
        and run it.** The driver `RIPPLETANK` needs; coin motors arrived. S8050,
        1N5817, 1kΩ, 10kΩ ([breadboard.md](../oscillators/vibration_driver/breadboard.md));
        `mpremote run main.py`. All `[PASS]` lines is done.
-7. [ ] **`safety/overvoltage_monitor` (`OVERVOLT`) — wire it with its input
+5. [ ] **`safety/overvoltage_monitor` (`OVERVOLT`) — wire it with its input
        on the Pico's 3V3 pin.** First run of a TL431A from the batch; the 3V3
        rail is the known voltage that proves it trips and clears. TL431A,
        LM358, S8050, trimpot, LED
        ([breadboard.md](../safety/overvoltage_monitor/breadboard.md)); `mpremote
        run main.py`, trimpot to each end when asked. All `[PASS]` lines and
        the LED flipping is done.
-8. [ ] **`measurement_tools/frequency_counter` (`FREQC`/`SIMPLECNT`) — wire
+6. [ ] **`measurement_tools/frequency_counter` (`FREQC`/`SIMPLECNT`) — wire
        the digital path and run the loopback self-test.** First counting of
        a real signal by the Pico's PWM hardware; also the tool that reads
        `ne555_astable`'s frequency. GP16 → 10kΩ → GP3 with two 1N5817 clamps
@@ -99,7 +82,7 @@ The torsion-balance experiment's orders and builds are in [open-torsion-balance]
       later: the on-hand Creality K1 (with PLA filament stock) can print
       feet/platform parts once this is actionable.
 - [ ] **`RIPPLETANK`** (2D ripple tank) — waits on `vibration_driver` (item
-      7): it becomes the wave dipper, driven by that circuit. Whether a
+      4): it becomes the wave dipper, driven by that circuit. Whether a
       ~150Hz coin motor makes useful ripples is untested; the mechanical side
       (a dipper arm and tank) is still to be worked out. For later: the
       on-hand Creality K1 (PLA on hand) could print a precise stepped/sloped
@@ -107,12 +90,16 @@ The torsion-balance experiment's orders and builds are in [open-torsion-balance]
 
 ## Deferred — considered and declined, no action needed
 
+- `signal_conditioning/lockin_amplifier` (`LOCKIN`/`DEMOD`) and `optical_shadow_readout` (`FORCEBAL`'s
+  optical readout) — shelved 2026-12-08: the torsion balance's readout is now two fab-assembled boards
+  into its main board, so neither breadboard is needed. The lock-in's DC chain read correctly on
+  2026-10-22 and it has never passed `main.py`; both designs stay in the repo.
 - `signal_conditioning/adc_ads1115` (`ADCDRV`) and `accelerometer_interface` (`ACCELIF`) — the
   ADS1115 module's and the GY-521's headers were soldered with bridges (the GY-521 since 2026-09-24,
   the ADS1115 on 2026-10-22), and the fab board carries its own ADC and accelerometer, so neither
   module is built. The designs stay in the repo as references. The ADS1115's refund window, if it
   matters, is on the order page.
-- RP2040-Zero and the optional RP2350-Zero — the fab board carries its own RP2040, so neither is a build target. Since 2026-12-02 the RP2040-Zero is the measuring tool for the open-torsion-balance bring-up (the Pico stays on the lock-in); its one open action, soldering its headers, is item 5 in that repo's `docs/TODO-arcticoder.md` and not repeated here. The RP2350 needs a chip check in the raw-register scripts first ([kb/rp2350_notes.md](kb/rp2350_notes.md)).
+- RP2040-Zero and the optional RP2350-Zero — the fab board carries its own RP2040, so neither is a build target. Since 2026-12-02 the RP2040-Zero is the measuring tool for the open-torsion-balance bring-up ; its one open action, soldering its headers, is in that repo's `docs/TODO-arcticoder.md` and not repeated here. The RP2350 needs a chip check in the raw-register scripts first ([kb/rp2350_notes.md](kb/rp2350_notes.md)).
 - `protection/active_current_limiter` (`ACTIVELIM`) — designed and
   simulated, one IRLZ44N on hand, but nothing on this bench needs its
   protection yet: it exists to guard `psu_medhigh`/`psu_high`, and that
@@ -178,7 +165,7 @@ The torsion-balance experiment's orders and builds are in [open-torsion-balance]
   [kb/todo_list_conventions.md](kb/todo_list_conventions.md).
 - Torsion fiber + mirror (`FORCEBAL`) — not needed. A beam balance with an
   optical shadow readout needs no purchase; the readout is designed
-  (`optical_shadow_readout`, in "Ready to build now"), the balance's
+  (`optical_shadow_readout`, shelved above), the balance's
   mechanics are not.
 
 ## Backlog — undesigned, long-tail
