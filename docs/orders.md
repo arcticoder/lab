@@ -773,7 +773,7 @@ recorded here.
 
 ## On order (placed, not yet received)
 
-### 2026-12-03 order (AliExpress, soldering bench and a button cell; placed by the user 2026-12-03, 3 line items; the tips and the tip cleaner arrived (user, 2026-12-20), the CR927 cells not reported yet; prices and delivery estimate not given to the agent)
+### 2026-12-03 order (AliExpress, soldering bench and a button cell; placed by the user 2026-12-03, 3 line items; the tips (fit the iron) and the tip cleaner (plated iron wire, per the listing) arrived (user, 2026-12-20), the CR927 cells not reported yet; prices and delivery estimate not given to the agent)
 
 | Item | Listing | Variant | Price |
 |------|---------|---------|-------|
