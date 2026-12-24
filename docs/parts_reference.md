@@ -815,7 +815,7 @@ figure) and, later, `RIPPLETANK`'s dipper.
 ## RP2040-Zero (2026-10-05 order)
 
 Item [1005005108143219](https://www.aliexpress.com/item/1005005108143219.html);
-ordered 2026-10-05; arrived by 2026-10-17 (headers and USB-C cable not reported). Same RP2040 and 2MB flash (W25Q16JV) as
+ordered 2026-10-05; arrived by 2026-10-17 with its header pins, soldered by the user 2026-12-23. The listing includes no USB-C cable. Same RP2040 and 2MB flash (W25Q16JV) as
 the Pico, on an 18.00 × 23.50mm board with USB-C, BOOT and RESET buttons, an
 ME6211-class 3.3V LDO (listing says 800mA; treat 500mA as the limit) and one
 WS2812 RGB LED on GP16. Pitch 2.54mm; castellated edges so it can also be
@@ -840,21 +840,25 @@ Differences from the Pico that matter to this repo's scripts:
 
 ### First power-up
 
-Headers and a USB-C data cable arrived. Steps:
+Needs a USB-C data cable (not part of the listing). Steps 1 to 5 were all done by 2026-12-23:
 
-1. Headers: soldered by the user (reported 2026-12-23).
+1. Solder the header pins.
 2. Hold `BOOT`, plug in the USB-C cable, release: a drive named `RPI-RP2` appears in
    Windows. Copy `RPI_PICO-20251209-v1.27.0.uf2` onto it (the same MicroPython
    build the Pico on the bench runs, from
    `https://micropython.org/resources/firmware/RPI_PICO-20251209-v1.27.0.uf2`; the
    board also works with micropython.org's `WAVESHARE_RP2040_ZERO` build). It
    reboots by itself.
-3. Attach it to WSL: `usbipd.exe list`, then `usbipd.exe attach --wsl --busid <id>`
-   (`bind` once, from an administrator shell, if it says "not shared").
+3. Attach it to WSL from PowerShell: `usbipd.exe list` (the board is `2e8a:0005`), `usbipd bind --busid <id>` once (from an
+   administrator shell), then `usbipd.exe attach --wsl --busid <id>`.
 4. `mpremote devs` lists it (`2e8a:0005`). Check the chip with
    `mpremote connect id:<serial> exec "import sys; print(sys.implementation)"`.
 5. `mpremote connect id:<serial> mount . run loopback_test.py` in
    `measurement_tools/signal_generator_r2r/` is a no-wiring self-test of its PIO and DMA.
+
+This board: serial `50552078a8998b1c`; on 2026-12-23 it reported MicroPython 1.27.0 (`RPI_PICO` build, so the machine name says
+Raspberry Pi Pico) and `loopback_test.py` passed all seven rates up to 62.5 MS/s. Over `usbipd`, `mpremote` can end with a
+`TimeoutError` traceback while closing the port, after the script's output is complete; the board stays attached.
 
 With the Pico and the Zero both attached, always name the board:
 `mpremote connect id:<serial> ...`; plain `mpremote run` picks the first it finds.
