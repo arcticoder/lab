@@ -79,6 +79,9 @@ during the walk. This rig has now had intermittent contacts three times.
 
 ### Part C — housekeeping from the same report
 
+2026-12-23: hand soldering and desoldering are available again (new, tinned tip; RP2040-Zero headers soldered), which supersedes the
+"no more hand soldering" wording in C1 and C2 below.
+
 - [ ] C1 — ADS1115 module: headers soldered with bridges. Tell the user not to power
       it until a photo shows which pins are bridged (a `VDD`–`GND` bridge shorts the
       3V3 rail). Move `TODO-arcticoder.md` items 3 (headers + Zero flash) and 4

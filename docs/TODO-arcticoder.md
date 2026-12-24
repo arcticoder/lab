@@ -31,7 +31,7 @@ status lives in `README.md`'s "built & bench-tested" table.
 
 ## What I need from you
 
-1. **Do not power the ADS1115 module** (its headers were soldered with bridges): it is shelved.
+Nothing right now.
 
 The torsion-balance experiment's orders and builds are in [open-torsion-balance](https://github.com/arcticoder/open-torsion-balance)'s
 `docs/TODO-arcticoder.md`. The AliExpress cart is shared, so lines from both lists are one checkout.
@@ -94,11 +94,9 @@ The torsion-balance experiment's orders and builds are in [open-torsion-balance]
   optical readout) — shelved 2026-12-08: the torsion balance's readout is now two fab-assembled boards
   into its main board, so neither breadboard is needed. The lock-in's DC chain read correctly on
   2026-10-22 and it has never passed `main.py`; both designs stay in the repo.
-- `signal_conditioning/adc_ads1115` (`ADCDRV`) and `accelerometer_interface` (`ACCELIF`) — the
-  ADS1115 module's and the GY-521's headers were soldered with bridges (the GY-521 since 2026-09-24,
-  the ADS1115 on 2026-10-22), and the fab board carries its own ADC and accelerometer, so neither
-  module is built. The designs stay in the repo as references. The ADS1115's refund window, if it
-  matters, is on the order page.
+- `signal_conditioning/adc_ads1115` (`ADCDRV`) and `accelerometer_interface` (`ACCELIF`) — not needed
+  for the torsion balance (its board carries its own ADC and accelerometer). Either can be built when
+  wanted: first clear the header bridges on its module with solder wick, and do not power it before that.
 - RP2040-Zero and the optional RP2350-Zero — the fab board carries its own RP2040, so neither is a build target. Since 2026-12-02 the RP2040-Zero is the measuring tool for the open-torsion-balance bring-up ; its one open action, soldering its headers, is in that repo's `docs/TODO-arcticoder.md` and not repeated here. The RP2350 needs a chip check in the raw-register scripts first ([kb/rp2350_notes.md](kb/rp2350_notes.md)).
 - `protection/active_current_limiter` (`ACTIVELIM`) — designed and
   simulated, one IRLZ44N on hand, but nothing on this bench needs its

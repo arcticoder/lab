@@ -64,6 +64,20 @@ can survive a visual check at build time.
 
 ---
 
+## On an RP2040-Zero
+
+`main.py` runs unchanged: `GP28` is the same ADC channel. Only the Pico pin
+numbers in this page differ, so use the Zero's silkscreen names:
+
+```
+Zero 3V3 → 10kΩ (R_REF) → GP28 → R_x under test → Zero GND
+```
+
+See [parts_reference.md § RP2040-Zero](../../docs/parts_reference.md#rp2040-zero)
+for flashing it and for naming the board when the Pico is also attached.
+
+---
+
 ## Files
 
 | File | Purpose |
@@ -164,8 +178,10 @@ mode.
 `R_ref` sits between the Pico's 3V3 rail and the divider midpoint, so even
 if `R_x` is a dead short to GND, the current is limited by whichever
 `R_REF` is currently wired in. At the original 10Ω config, that's
-3.3V / 10Ω ≈ 330mA — well inside what a Pico GPIO can source without
-damage, and small enough that a genuinely low `R_x` (like the ~1Ω jumper
+3.3V / 10Ω ≈ 330mA from the 3V3 rail, and about 1W in `R_ref` itself
+with `R_x` shorted: **far over a 1/4W resistor's rating**, so use a 10Ω
+reference only if it is a 1W network (ten 1Ω 1W parts in series). The
+current is small enough that a genuinely low `R_x` (like the ~1Ω jumper
 chain this jig was built to measure) doesn't need any additional current
 limiting of its own. At the current 10kΩ config (§ "Current
 configuration" above), a dead short caps at 3.3V / 10kΩ ≈ 0.33mA —
