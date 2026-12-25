@@ -67,7 +67,8 @@ can survive a visual check at build time.
 ## On an RP2040-Zero
 
 `main.py` runs unchanged: `GP28` is the same ADC channel. Only the Pico pin
-numbers in this page differ, so use the Zero's silkscreen names:
+numbers in this page differ, so use the Zero's silkscreen names. With its headers on the Zero does not seat in a breadboard: leave it off,
+pins up, and reach `3V3`, `GP28` and `GND` with male-to-female jumpers.
 
 ```
 Zero 3V3 → 10kΩ (R_REF) → GP28 → R_x under test → Zero GND

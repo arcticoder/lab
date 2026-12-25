@@ -836,7 +836,7 @@ Differences from the Pico that matter to this repo's scripts:
 | 3V3(OUT) pin 36, GND pin 38 etc. in breadboard tables | Pin numbers differ; use the silkscreen names `3V3`, `GND`, `GPn` |
 | `GP29` | Free ADC3 on a header (on the Pico it measures VSYS) |
 | `ADC_VREF` pin (planned `REFGEN2`) | Not broken out, so an external ADC reference can't be fitted |
-| Breadboard width | Narrower than the Pico (18mm against 21mm), so it leaves more free holes on each side of the channel |
+| Breadboard | With all headers soldered it cannot be seated: the pins run along three sides and some always land on the center channel. Use it off the board with male-to-female jumpers |
 
 ### First power-up
 
