@@ -81,3 +81,10 @@ Six photos of the tool bags' contents (not the `SCREWS + NUTS` or `NOZZLES` sub-
 ## 2026-11-26 arrivals filed
 Safety glasses (SCVCN photochromic) went to `HAND TOOLS` > `CUT + FILE` (used with the hacksaw blades and needle files for the brass cut); the 1/2/5/10/20 g nickel-plated steel set to `BALANCE MATERIALS` > `CALIBRATION` (the N42 discs are in `ELECTRONICS` > `MISC`: different bags keep them apart); `clamp_plate` x5 to `FAB BOARDS` (the user filed them; two photos looked at and deleted). The set has not been weighed (user task: the 20, 10 and 5 g pieces on the 0.1 g scale; the 1 and 2 g pieces are too light for it).
 
+
+## 2026-12-21 to 24
+- An outer bag may hold loose parts beside its sub-bags: `HAND TOOLS`/`PRINTER` holds everything loose except the nozzles in `NOZZLES`.
+- A new container, the **blue box** (not a freezer bag): a phone-repair tool set plus the mechanical pencil, the yellow multi-tool pen (so `DRIVERS` no longer holds it), the allen-key handle, pin vise and the K1's axis grease (use at 500 print hours). Contents are listed in `inventory.md`.
+- The CR927 cells arrived (one in an LED light, one in the Battery Daddy case).
+- One 830-point board is occupied by the shelved lock-in build (teardown is on the user's balance list).
+- Open the original photos before saying what an item is; the grease tube's print is Chinese (brand and net weight only), so read it and say what it does and does not state.

@@ -118,3 +118,7 @@ selects one. On 2026-10-19 the session started with `mpremote: no device found` 
 plugged it in mid-session and `mpremote devs` listed `/dev/ttyACM0` at once (no attach step
 was needed that time).
 
+
+## Which reference resistor is fitted, without touching the rig (2026-12-24)
+With the probes open, turn on the RP2040's internal pull-down on the ADC pin after creating the ADC (PADS_BANK0 0x4001c000 + 4 + 4*gpio, bit 2 through the +0x2000 set and +0x3000 clear aliases). The pull-down is about 50-80 k: a 10 k reference drops the reading from 3.25 V to about 2.7 V; 1 k or less leaves it near 3.2 V.
+A reading of a few hundred ohms or tens of kohm while probes are being touched together is usually the 50 ms average mixing open and closed samples (3 % open at 10 k reads about 360 ohm); ask for both tips in one breadboard row before suspecting wiring.

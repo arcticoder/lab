@@ -38,3 +38,7 @@ attached test report is for a different size (20×6×2mm) and shows about 11%
 total rare earth; recorded as unverified strength. The magnets are
 radially magnetized, which changes how `hall_amplifier`'s magnet test is
 done (curved side toward the sensor).
+
+## 2026-12-23/24: in service
+Headers soldered (they came with the board; the listing has no USB-C cable, and the user has one). Flashed with the Pico's MicroPython 1.27.0 `RPI_PICO` build, so it reports itself as a Pico: tell the two apart by serial (`50552078a8998b1c` is the Zero; `mpremote connect id:...`). The user attaches it with `usbipd bind` then `attach --wsl`; `loopback_test.py` passed all rates. **It cannot be seated in a breadboard** with headers on (pins on three sides; some always land on the center channel): use it off the board, pins up, with male-to-female jumpers. Over usbip, `mpremote` can raise `TimeoutError` while closing the port after the output is complete; the board stays attached.
+This supersedes the "still unrecorded" sentence above.

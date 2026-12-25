@@ -316,7 +316,7 @@ Printing with these: the balance's frame plan is in `open-torsion-balance/docs/p
 | Digital calipers (LCD) | 1 | Received 2026-11-09 (AliExpress, with the thin nuts); working since the LR44 cells arrived 2026-12-07. Resolution 0.1 mm (0.01 in), accuracy ±0.2 mm: ask for one decimal. Bag: `HAND TOOLS`, sub-bag `MEASURE` |
 | X-acto knife with one blade fitted | 1 | Owned (user, 2026-11-20); the spare blades are stored elsewhere. Strip cutting. Bag: `CUT + FILE` |
 | Steel ruler, stainless, 30 cm | 1 | Owned (user, 2026-11-20). Strip cutting. Stays out of the freezer bags for now |
-| Yellow multi-tool pen with a built-in small bubble level | 1 | Owned (user, 2026-11-20). This is the bubble level for the balance trim (another small level is on a tape measure in the kitchen). Bag: `DRIVERS` |
+| Yellow multi-tool pen with a built-in small bubble level | 1 | Owned (user, 2026-11-20). This is the bubble level for the balance trim (another small level is on a tape measure in the kitchen). Bag: blue box (moved 2026-12-21) |
 | Printed solder-wire holder (MakerWorld 2064457) | 1 | Owned; partial print because of fit issues, works as is. Bag: `SOLDERING` |
 | Printed revolver 2-speed screwdriver (Printables 752423) | 1 | Owned; stuck on the fast, low-torque speed. Bag: `DRIVERS` |
 | Printed JST tweezers (Printables 461004) | 1 | Owned. Bag: `GRIP + STRIP` |
