@@ -122,3 +122,8 @@ was needed that time).
 ## Which reference resistor is fitted, without touching the rig (2026-12-24)
 With the probes open, turn on the RP2040's internal pull-down on the ADC pin after creating the ADC (PADS_BANK0 0x4001c000 + 4 + 4*gpio, bit 2 through the +0x2000 set and +0x3000 clear aliases). The pull-down is about 50-80 k: a 10 k reference drops the reading from 3.25 V to about 2.7 V; 1 k or less leaves it near 3.2 V.
 A reading of a few hundred ohms or tens of kohm while probes are being touched together is usually the 50 ms average mixing open and closed samples (3 % open at 10 k reads about 360 ohm); ask for both tips in one breadboard row before suspecting wiring.
+
+## Ohm-rig readings on an unpowered assembled board (2026-12-25)
+- A powered-off rail is not a resistor: chips conduct like diodes (settled 0.9-1.0 V through 10 kohm on three rails of a good board). Test for a short by settled voltage (below 0.3 V), not by a high-resistance limit.
+- Do not repeat with probes swapped: reversed polarity forward-biases protection diodes.
+- Hand-held jumper tips give intermittent contact and scrolling values that mix open and closed samples; use a script that waits for a steady reading (`open-torsion-balance/tools/rail_short_check.py`), and require under 0.05 V for the tips-together test (a poor touch read 0.23 V).
