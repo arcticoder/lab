@@ -29,6 +29,8 @@ the load.
 
 ---
 
+**Shunt now:** `main.py` uses `SHUNT_OHMS = 1.00`, for the 1 Ω 1 % metal-film resistor. The jumper-wire chain described below is the 1.005 Ω shunt used for the polyfuse tests.
+
 ## Why ~1Ω instead of 10Ω
 
 At 500mA, a 10Ω shunt would drop 5V — more than the whole battery pack

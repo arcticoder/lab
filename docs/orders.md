@@ -135,7 +135,7 @@ notes below stay for that day.
 
 ## In cart (not yet checked out)
 
-Empty as of 2026-11-14 (the glasses and the weight set were placed the same day, see below).
+As of 2026-12-25: a 5-pack of 4-pin JST SH1.0 connectors (C$1.23 with coins, C$2.92 shipping, C$6.78 short of free shipping) for the balance's readout panel. Held, not padded; revisit condition in `open-torsion-balance/docs/TODO-BLOCKED.md`. Confirm before paying that it is a cable with a plug on both ends.
 
 ## Ordered, not yet arrived
 

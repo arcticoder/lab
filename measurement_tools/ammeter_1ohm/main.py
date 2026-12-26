@@ -3,8 +3,8 @@ import time
 
 adc = machine.ADC(26)  # GPIO 26 = ADC0
 
-# Measured shunt resistance from the voltage divider test
-SHUNT_OHMS = 1.005  
+# 1 ohm 1% metal-film resistor
+SHUNT_OHMS = 1.00
 V_REF = 3.3
 
 def get_current_ma(samples=20):
