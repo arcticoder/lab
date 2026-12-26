@@ -135,7 +135,7 @@ notes below stay for that day.
 
 ## In cart (not yet checked out)
 
-As of 2026-12-25: a 5-pack of 4-pin JST SH1.0 connectors (C$1.23 with coins, C$2.92 shipping, C$6.78 short of free shipping) for the balance's readout panel. Held, not padded; revisit condition in `open-torsion-balance/docs/TODO-BLOCKED.md`. Confirm before paying that it is a cable with a plug on both ends.
+Nothing to buy as of 2026-12-25. A 5-pack of 4-pin JST SH1.0 pigtails (plug on one end, loose wires on the other) was in the cart and is the wrong part; the balance needs cables with a plug on both ends (`open-torsion-balance/docs/TODO-BLOCKED.md`).
 
 ## Ordered, not yet arrived
 
